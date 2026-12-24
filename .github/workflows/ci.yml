@@ -23,9 +23,11 @@ jobs:
         os: [ubuntu-latest, windows-latest, macos-latest]
 
     steps:
-      - uses: actions/checkout@v7
-      - uses: jdx/mise-action@v5
-      - uses: Swatinem/rust-cache@v2
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@v5.7.0
+      - uses: Swatinem/rust-cache@v2.9.3
         with:
           shared-key: cargo-${{ runner.os }}
       - run: mise run renderdag:ci
