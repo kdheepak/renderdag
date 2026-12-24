@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1](https://github.com/kdheepak/renderdag/compare/v0.4.0...v0.4.1) - 2026-12-24
+
+### Other
+
+- lock GitHub Actions dependencies
+- *(deps)* bump jdx/mise-action from 4 to 5 ([#10](https://github.com/kdheepak/renderdag/pull/10))
+
 ## [0.4.0](https://github.com/kdheepak/renderdag/compare/v0.3.1...v0.4.0) - 2026-08-23
 
 ### Added
