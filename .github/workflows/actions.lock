@@ -10,16 +10,16 @@ workflows:
     '.github/workflows/release-plz.yml':
         - 'actions/checkout@v7.0.1'
         - 'dtolnay/rust-toolchain@master'
-        - 'release-plz/action@v0.5.149'
+        - 'release-plz/action@v0.5.150'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536':
-        ref: 'v1.29.0'
-        commit: 'sha1-4d49f1d1ac88532b821c23d8f99c7ead3753d536'
+    'cargo-bins/cargo-binstall@7798e8ee46eeeed4ee36147331e6e758adb40222':
+        ref: 'v1.31.0'
+        commit: 'sha1-7798e8ee46eeeed4ee36147331e6e758adb40222'
         owner_id: 110581826
         repo_id: 321270638
     'dtolnay/rust-toolchain@master':
@@ -32,15 +32,15 @@ dependencies:
         commit: 'sha1-c722c743dbd892aaee8cd40b27c07c71f159aa28'
         owner_id: 216188
         repo_id: 738284564
-    'release-plz/action@v0.5.149':
-        ref: 'v0.5.149'
-        commit: 'sha1-9e6a522cd311cdbedafbbb111a9aa82d2f97f90b'
+    'release-plz/action@v0.5.150':
+        ref: 'v0.5.150'
+        commit: 'sha1-657f8e1af14ddd2a742c9aa156dcf4074329f273'
         owner_id: 188756284
         repo_id: 476470908
         uses:
-            - 'cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536'
+            - 'cargo-bins/cargo-binstall@7798e8ee46eeeed4ee36147331e6e758adb40222'
             - 'release-plz/git-config@59144859caf016f8b817a2ac9b051578729173c4'
-            - 'taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a'
+            - 'taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037'
     'release-plz/git-config@59144859caf016f8b817a2ac9b051578729173c4':
         ref: 'v0.1.2'
         commit: 'sha1-59144859caf016f8b817a2ac9b051578729173c4'
@@ -51,8 +51,8 @@ dependencies:
         commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         owner_id: 580492
         repo_id: 298565987
-    'taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a':
-        ref: 'v2.90.12'
-        commit: 'sha1-43dc658ea8a4fa76c68a84c0acd17c34169b6e2a'
+    'taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037':
+        ref: 'v2.91.10'
+        commit: 'sha1-fa9a24974447b01f323a039fb99616ba813a2037'
         owner_id: 43724913
         repo_id: 442947557

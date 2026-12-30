@@ -24,7 +24,7 @@ jobs:
         with:
           toolchain: stable
       - name: Run release-plz
-        uses: release-plz/action@v0.5.149
+        uses: release-plz/action@v0.5.150
         with:
           command: release
         env:
@@ -52,7 +52,7 @@ jobs:
         with:
           toolchain: stable
       - name: Run release-plz
-        uses: release-plz/action@v0.5.149
+        uses: release-plz/action@v0.5.150
         with:
           command: release-pr
         env:
